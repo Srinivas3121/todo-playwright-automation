@@ -5,6 +5,11 @@ export const testData = {
         password: "password123"
     },
 
+    invalidLogin: {
+        email: "qa@example.com",
+        password: "wrongpassword"
+    },
+
     task: {
         description: "Automation Testing"
     }
